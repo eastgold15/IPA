@@ -1,0 +1,20 @@
+<svg width="200" height="150" viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg">
+  <!-- 脸部轮廓 -->
+  <ellipse cx="100" cy="75" rx="80" ry="70" fill="#fdbcb4" stroke="#e8a298" stroke-width="2"/>
+  
+  <!-- 嘴巴 - /iː/ 音的嘴型：微笑状，嘴角向两边拉开 -->
+  <path d="M 60 95 Q 100 85 140 95" fill="none" stroke="#8b4513" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- 嘴唇 -->
+  <ellipse cx="100" cy="95" rx="20" ry="3" fill="#cd5c5c"/>
+  
+  <!-- 牙齿提示线 -->
+  <line x1="85" y1="95" x2="115" y2="95" stroke="white" stroke-width="2"/>
+  
+  <!-- 鼻子 -->
+  <path d="M 95 65 Q 100 70 105 65" fill="none" stroke="#e8a298" stroke-width="2"/>
+  
+  <!-- 标注文字 -->
+  <text x="100" y="130" text-anchor="middle" font-family="Arial" font-size="14" fill="#333">/iː/ 长音i</text>
+  <text x="100" y="145" text-anchor="middle" font-family="Arial" font-size="10" fill="#666">嘴角向两边拉开，呈微笑状</text>
+</svg>

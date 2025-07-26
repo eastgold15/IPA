@@ -15,7 +15,7 @@
     }
   },
   "tabBar": {
-    "custom": true,
+    "custom": false,
     "color": "#999999",
     "selectedColor": "#018d71",
     "backgroundColor": "#F8F8F8",
@@ -76,6 +76,83 @@
       "style": {
         "navigationBarTitleText": "Vue Query 请求演示"
       }
+    },
+    {
+      "path": "pages/conversation/conversation",
+      "type": "page",
+      "layout": "tabbar",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "对话"
+      }
+    },
+    {
+      "path": "pages/phonetics/alphabet",
+      "type": "page",
+      "style": {
+        "navigationBarTitleText": "字母发音",
+        "navigationBarBackgroundColor": "#10b981",
+        "navigationBarTextStyle": "white",
+        "navigationBarHeight": "44px"
+      }
+    },
+    {
+      "path": "pages/phonetics/cards",
+      "type": "page",
+      "style": {
+        "navigationBarTitleText": "音标卡片",
+        "navigationBarBackgroundColor": "#3b82f6",
+        "navigationBarTextStyle": "white",
+        "navigationBarHeight": "44px"
+      }
+    },
+    {
+      "path": "pages/phonetics/detail",
+      "type": "page",
+      "style": {
+        "navigationBarTitleText": "音标详情",
+        "navigationBarBackgroundColor": "#3b82f6",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/phonetics/index",
+      "type": "page",
+      "layout": "default",
+      "style": {
+        "navigationBarTitleText": "音标总览",
+        "navigationBarBackgroundColor": "#f8f9fa"
+      }
+    },
+    {
+      "path": "pages/phonetics/list",
+      "type": "page",
+      "style": {
+        "navigationBarTitleText": "音标学习",
+        "navigationBarBackgroundColor": "#3b82f6",
+        "navigationBarTextStyle": "white",
+        "navigationBarHeight": "44px"
+      }
+    },
+    {
+      "path": "pages/phonetics/mouth-shape",
+      "type": "page"
+    },
+    {
+      "path": "pages/phonetics/phonetic-chart",
+      "type": "page"
+    },
+    {
+      "path": "pages/resume/resume",
+      "type": "page",
+      "layout": "default",
+      "style": {
+        "navigationBarTitleText": "简历信息收集"
+      }
+    },
+    {
+      "path": "pages/video/video-player",
+      "type": "page"
     }
   ],
   "subPackages": [
