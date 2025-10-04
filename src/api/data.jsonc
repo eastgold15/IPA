@@ -1,0 +1,873 @@
+{
+  "data": {
+    // 长元音 (详细数据)
+    "longVowels": [
+      {
+        "symbol": "/iː/",
+        "type": "长元音",
+        "description": "口型：咧嘴，微笑。舌位：舌尖抵下齿，舌头中前部向上颚抬起。",
+        "examples": [
+          "tea",
+          "eat",
+          "sea",
+          "we",
+          "see",
+          "tree"
+        ],
+        "contrasts": [
+          "/ɪ/ - /iː/",
+          "bit - beat"
+        ],
+        "image": "/static/images/clip_image001-20250726215647-y78bxss.jpg",
+        "audioFile": "Vowels_1a.mp3"
+      },
+      {
+        "symbol": "/ɪ/",
+        "type": "短元音",
+        "description": "口型：放松，半个手指。舌位：舌尖抵下齿，舌两侧抵上齿两侧，舌前部抬高。",
+        "examples": [
+          "it",
+          "is",
+          "big",
+          "sit",
+          "ship",
+          "fish"
+        ],
+        "contrasts": [
+          "/iː/ - /ɪ/",
+          "sheep - ship"
+        ],
+        "image": "/static/images/clip_image002-20250726215647-fr8g82s.jpg",
+        "audioFile": "Vowels_2a.mp3"
+      },
+      {
+        "symbol": "/uː/",
+        "type": "长元音",
+        "description": "口型：嘟起，收紧。舌位：舌后部抬起，舌位比/ʊ/高。",
+        "examples": [
+          "two",
+          "to",
+          "do",
+          "food",
+          "moon",
+          "blue"
+        ],
+        "contrasts": [
+          "/ʊ/ - /uː/",
+          "book - boot"
+        ],
+        "image": "/static/images/clip_image006-20250726215647-1edjy8w.jpg",
+        "audioFile": "Vowels_3a.mp3"
+      },
+      {
+        "symbol": "/ʊ/",
+        "type": "短元音",
+        "description": "口型：微张，稍向前突出。舌位：舌尖离开下齿，舌身后缩，舌后部抬起。",
+        "examples": [
+          "book",
+          "good",
+          "put",
+          "foot",
+          "look",
+          "could"
+        ],
+        "contrasts": [
+          "/uː/ - /ʊ/",
+          "fool - full"
+        ],
+        "image": "/static/images/clip_image004-20250726215647-u57hy71.jpg",
+        "audioFile": "Vowels_4a.mp3"
+      },
+      {
+        "symbol": "/ɑː/",
+        "type": "长元音",
+        "description": "口型：张大，齿间2-3个手指。舌位：舌尖放在下齿龈床下面，舌后部稍抬起。",
+        "examples": [
+          "are",
+          "far",
+          "art",
+          "bar",
+          "ask",
+          "class"
+        ],
+        "contrasts": [
+          "/ʌ/ - /ɑː/",
+          "cut - cart"
+        ],
+        "image": "/static/images/clip_image008-20250726215647-ow47yh1.jpg",
+        "audioFile": "Vowels_11a.mp3"
+      },
+      {
+        "symbol": "/ʌ/",
+        "type": "短元音",
+        "description": "口型：稍扁，开口度比/ɑː/小。舌位：舌尖轻触下齿，舌后部抬起。",
+        "examples": [
+          "come",
+          "us",
+          "love",
+          "luck",
+          "son",
+          "up"
+        ],
+        "contrasts": [
+          "/ɑː/ - /ʌ/",
+          "calm - come"
+        ],
+        "image": "/static/images/clip_image010-20250726215647-kbz6e1x.jpg",
+        "audioFile": "Vowels_10a.mp3"
+      },
+      {
+        "symbol": "/ə/",
+        "type": "中性元音",
+        "description": "口型：微张，扁平。舌位：舌身平放，舌中部抬起。松弛的元音，经常出现在词尾。",
+        "examples": [
+          "the",
+          "of",
+          "about",
+          "butter",
+          "banana",
+          "sofa"
+        ],
+        "contrasts": [
+          "重读 - 弱读",
+          "can - can't"
+        ],
+        "image": "/static/images/clip_image012-20250726215647-19vqr2h.jpg",
+        "audioFile": "Vowels_6a.mp3"
+      },
+      {
+        "symbol": "/ɜː/",
+        "type": "长元音",
+        "description": "口型：微张，扁平。舌位：舌身平放，舌中部抬起。比较紧致的音，往往是单词的主元音。",
+        "examples": [
+          "bird",
+          "sir",
+          "dirty",
+          "fur",
+          "her",
+          "hurt"
+        ],
+        "contrasts": [
+          "/ə/ - /ɜː/",
+          "about - bird"
+        ],
+        "image": "/static/images/clip_image013-20250726215647-8b6sof0.jpg",
+        "audioFile": "Vowels_7a.mp3"
+      },
+      {
+        "symbol": "/ɒ/",
+        "type": "短元音",
+        "description": "口型：嘟起，呈椭圆形，齿间1个手指距离。舌位：舌身降低，并后缩。",
+        "examples": [
+          "what",
+          "sock",
+          "off",
+          "shop",
+          "hot",
+          "dog"
+        ],
+        "contrasts": [
+          "/ɔː/ - /ɒ/",
+          "saw - sock"
+        ],
+        "image": "/static/images/clip_image013-20250726215647-8b6sof0.jpg"
+      },
+      {
+        "symbol": "/ɔː/",
+        "type": "长元音",
+        "description": "口型：更圆更小，并向前突出。舌位：后缩，舌后部抬得比/ɒ/略高。",
+        "examples": [
+          "law",
+          "war",
+          "all",
+          "door",
+          "four",
+          "more"
+        ],
+        "contrasts": [
+          "/ɒ/ - /ɔː/",
+          "cot - caught"
+        ],
+        "image": "/static/images/clip_image015-20250726215647-tuobf3y.jpg",
+        "audioFile": "Vowels_8a.mp3"
+      },
+      {
+        "symbol": "/e/",
+        "type": "短元音",
+        "description": "口型：微张，齿间1个食指距离。舌位：舌尖抵下齿，舌前部稍抬起。",
+        "examples": [
+          "pen",
+          "pencil",
+          "when",
+          "went",
+          "bed",
+          "egg"
+        ],
+        "contrasts": [
+          "/ɪ/ - /e/",
+          "bit - bet"
+        ],
+        "image": "/static/images/clip_image017-20250726215647-y5cqbxb.jpg",
+        "audioFile": "Vowels_5a.mp3"
+      },
+      {
+        "symbol": "/æ/",
+        "type": "短元音",
+        "description": "口型：张大，齿间2-3个手指距离。舌位：舌尖抵下齿，舌前部抬高，舌位比/e/更低。",
+        "examples": [
+          "apple",
+          "bad",
+          "at",
+          "hat",
+          "act",
+          "mad"
+        ],
+        "contrasts": [
+          "/e/ - /æ/",
+          "pen - pan"
+        ],
+        "image": "/static/images/clip_image018-20250726215647-klg0fy3.jpg",
+        "audioFile": "Vowels_9a.mp3"
+      }
+    ],
+    // 短元音 (详细数据)
+    "shortVowels": [
+      {
+        "symbol": "/ɪ/",
+        "type": "短元音",
+        "description": "口型：放松，半个手指。舌位：舌尖抵下齿，舌两侧抵上齿两侧，舌前部抬高。",
+        "examples": [
+          "it",
+          "is",
+          "big",
+          "sit",
+          "ship",
+          "fish"
+        ],
+        "contrasts": [
+          "/iː/ - /ɪ/",
+          "sheep - ship"
+        ],
+        "image": "/static/images/clip_image002-20250726215647-fr8g82s.jpg",
+        "audioFile": "Vowels_2a.mp3"
+      },
+      {
+        "symbol": "/ʊ/",
+        "type": "短元音",
+        "description": "口型：微张，稍向前突出。舌位：舌尖离开下齿，舌身后缩，舌后部抬起。",
+        "examples": [
+          "book",
+          "good",
+          "put",
+          "foot",
+          "look",
+          "could"
+        ],
+        "contrasts": [
+          "/uː/ - /ʊ/",
+          "fool - full"
+        ],
+        "image": "/static/images/clip_image004-20250726215647-u57hy71.jpg",
+        "audioFile": "Vowels_4a.mp3"
+      },
+      {
+        "symbol": "/ʌ/",
+        "type": "短元音",
+        "description": "口型：稍扁，开口度比/ɑː/小。舌位：舌尖轻触下齿，舌后部抬起。",
+        "examples": [
+          "come",
+          "us",
+          "love",
+          "luck",
+          "son",
+          "up"
+        ],
+        "contrasts": [
+          "/ɑː/ - /ʌ/",
+          "calm - come"
+        ],
+        "image": "/static/images/clip_image010-20250726215647-kbz6e1x.jpg",
+        "audioFile": "Vowels_10a.mp3"
+      },
+      {
+        "symbol": "/ə/",
+        "type": "中性元音",
+        "description": "口型：微张，扁平。舌位：舌身平放，舌中部抬起。松弛的元音，经常出现在词尾。",
+        "examples": [
+          "the",
+          "of",
+          "about",
+          "butter",
+          "banana",
+          "sofa"
+        ],
+        "contrasts": [
+          "重读 - 弱读",
+          "can - can't"
+        ],
+        "image": "/static/images/clip_image012-20250726215647-19vqr2h.jpg",
+        "audioFile": "Vowels_6a.mp3"
+      },
+      {
+        "symbol": "/ɒ/",
+        "type": "短元音",
+        "description": "口型：嘟起，呈椭圆形，齿间1个手指距离。舌位：舌身降低，并后缩。",
+        "examples": [
+          "what",
+          "sock",
+          "off",
+          "shop",
+          "hot",
+          "dog"
+        ],
+        "contrasts": [
+          "/ɔː/ - /ɒ/",
+          "saw - sock"
+        ],
+        "image": "/static/images/clip_image013-20250726215647-8b6sof0.jpg",
+        "audioFile": "Vowels_12a.mp3"
+      },
+      {
+        "symbol": "/e/",
+        "type": "短元音",
+        "description": "口型：微张，齿间1个食指距离。舌位：舌尖抵下齿，舌前部稍抬起。",
+        "examples": [
+          "pen",
+          "pencil",
+          "when",
+          "went",
+          "bed",
+          "egg"
+        ],
+        "contrasts": [
+          "/ɪ/ - /e/",
+          "bit - bet"
+        ],
+        "image": "/static/images/clip_image017-20250726215647-y5cqbxb.jpg",
+        "audioFile": "Vowels_5a.mp3"
+      },
+      {
+        "symbol": "/æ/",
+        "type": "短元音",
+        "description": "口型：张大，齿间2-3个手指距离。舌位：舌尖抵下齿，舌前部抬高，舌位比/e/更低。",
+        "examples": [
+          "apple",
+          "bad",
+          "at",
+          "hat",
+          "act",
+          "mad"
+        ],
+        "contrasts": [
+          "/e/ - /æ/",
+          "pen - pan"
+        ],
+        "image": "/static/images/clip_image018-20250726215647-klg0fy3.jpg",
+        "audioFile": "Vowels_9a.mp3"
+      }
+    ],
+    // 双元音 (详细数据)
+    "diphthongs": [
+      {
+        "symbol": "/aɪ/",
+        "type": "双元音",
+        "description": "口型：从张大到扁平。舌位：舌尖从下齿龈下面到舌尖。",
+        "examples": [
+          "buy",
+          "my",
+          "like",
+          "idea",
+          "try",
+          "sky"
+        ],
+        "contrasts": [
+          "/aɪ/ - /eɪ/",
+          "buy - bay"
+        ],
+        "image": "/static/images/clip_image020-20250726215647-rx4ncr6.jpg",
+        "audioFile": "Dipthongs_7a.mp3"
+      },
+      {
+        "symbol": "/eɪ/",
+        "type": "双元音",
+        "description": "口型：半开到合。舌位：舌尖轻触下齿。",
+        "examples": [
+          "day",
+          "may",
+          "say",
+          "pay",
+          "late",
+          "great"
+        ],
+        "contrasts": [
+          "/eɪ/ - /aɪ/",
+          "day - die"
+        ],
+        "image": "/static/images/clip_image023-20250726215647-kofk474.jpg",
+        "audioFile": "Dipthongs_2a.mp3"
+      },
+      {
+        "symbol": "/ɔɪ/",
+        "type": "双元音",
+        "description": "口型：嘟起到扁平。舌位：舌尖从下齿龈下面到齿间。",
+        "examples": [
+          "boy",
+          "toy",
+          "joy",
+          "coin",
+          "voice",
+          "point"
+        ],
+        "contrasts": [
+          "/ɔɪ/ - /aɪ/",
+          "boy - buy"
+        ],
+        "image": "/static/images/clip_image022-20250726215647-ltyevmh.jpg",
+        "audioFile": "Dipthongs_4a.mp3"
+      },
+      {
+        "symbol": "/aʊ/",
+        "type": "双元音",
+        "description": "口型：由大到小，双唇收圆。舌位：舌尖由低到高。",
+        "examples": [
+          "now",
+          "how",
+          "mouth",
+          "loud",
+          "down",
+          "cloud"
+        ],
+        "contrasts": [
+          "/aʊ/ - /əʊ/",
+          "now - no"
+        ],
+        "image": "/static/images/clip_image025-20250726215647-lrm2uuv.jpg",
+        "audioFile": "Dipthongs_8a.mp3"
+      },
+      {
+        "symbol": "/əʊ/",
+        "type": "双元音",
+        "description": "口型：半开到收圆。舌位：舌中部抬起到舌后部抬起舌身后缩。",
+        "examples": [
+          "so",
+          "show",
+          "boat",
+          "hope",
+          "know",
+          "old"
+        ],
+        "contrasts": [
+          "/əʊ/ - /aʊ/",
+          "so - sow"
+        ],
+        "image": "/static/images/clip_image027-20250726215647-b4dvfoa.jpg",
+        "audioFile": "Dipthongs_5a.mp3"
+      },
+      {
+        "symbol": "/ɪə/",
+        "type": "双元音",
+        "description": "口型：微张，半开。舌位：舌尖抵下齿。",
+        "examples": [
+          "ear",
+          "deer",
+          "fear",
+          "idea",
+          "here",
+          "near"
+        ],
+        "contrasts": [
+          "/ɪə/ - /eə/",
+          "ear - air"
+        ],
+        "image": "/static/images/clip_image029-20250726215647-5f3m7ox.jpg",
+        "audioFile": "Dipthongs_1a.mp3"
+      },
+      {
+        "symbol": "/eə/",
+        "type": "双元音",
+        "description": "口型：微张，半开，比/ɪə/开口略大。舌位：舌尖抵下齿。",
+        "examples": [
+          "air",
+          "bear",
+          "care",
+          "hair",
+          "wear",
+          "share"
+        ],
+        "contrasts": [
+          "/eə/ - /ɪə/",
+          "bear - beer"
+        ],
+        "image": "/static/images/clip_image031-20250726215647-wm7yrlj.jpg",
+        "audioFile": "Dipthongs_3a.mp3"
+      },
+      {
+        "symbol": "/ʊə/",
+        "type": "双元音",
+        "description": "口型：收圆到半开。舌位：舌身后缩到舌中部抬起。",
+        "examples": [
+          "tour",
+          "sure",
+          "pure",
+          "poor",
+          "cure",
+          "fewer"
+        ],
+        "contrasts": [
+          "/ʊə/ - /ɔː/",
+          "poor - paw"
+        ],
+        "image": "/static/images/clip_image033-20250726215647-dat2n0r.jpg",
+        "audioFile": "Dipthongs_6a.mp3"
+      }
+    ],
+    // 清辅音 (详细数据)
+    "voicelessConsonants": [
+      {
+        "symbol": "/p/",
+        "type": "清辅音",
+        "description": "口型：双唇紧闭然后突然放开，让口腔内气流冲出，爆破成音。舌位：自然放置，用不到舌头。",
+        "examples": [
+          "pack",
+          "pan",
+          "cap",
+          "pair",
+          "put",
+          "top"
+        ],
+        "contrasts": [
+          "/p/ - /b/",
+          "pack - back"
+        ],
+        "image": "/static/images/clip_image039-20250726215647-axawll8.jpg",
+        "audioFile": "Consonants_1a.mp3"
+      },
+      {
+        "symbol": "/t/",
+        "type": "清辅音",
+        "description": "口型：微张。舌位：舌尖紧贴上齿龈形成阻碍，然后突然放开让口腔内气流冲出，爆破成音。",
+        "examples": [
+          "to",
+          "bet",
+          "eight",
+          "town",
+          "top",
+          "cat"
+        ],
+        "contrasts": [
+          "/t/ - /d/",
+          "to - do"
+        ],
+        "image": "/static/images/clip_image035-20250726215647-1yu3k8b.jpg",
+        "audioFile": "Consonants_3a.mp3"
+      },
+      {
+        "symbol": "/k/",
+        "type": "清辅音",
+        "description": "口型：微张。舌位：舌后部隆起，紧贴软腭形成阻碍，然后突然放开让口腔内气流冲出，爆破成音。",
+        "examples": [
+          "back",
+          "came",
+          "clue",
+          "pick",
+          "key",
+          "cat"
+        ],
+        "contrasts": [
+          "/k/ - /g/",
+          "came - game"
+        ],
+        "image": "/static/images/clip_image037-20250726215647-7akynvo.jpg",
+        "audioFile": "Consonants_5a.mp3"
+      }
+    ],
+    // 浊辅音 (详细数据)
+    "voicedConsonants": [
+      {
+        "symbol": "/b/",
+        "type": "浊辅音",
+        "description": "口型：双唇紧闭然后突然放开，声带振动。舌位：自然放置，用不到舌头。",
+        "examples": [
+          "back",
+          "ban",
+          "cab",
+          "bare",
+          "big",
+          "job"
+        ],
+        "contrasts": [
+          "/b/ - /p/",
+          "back - pack"
+        ],
+        "image": "/static/images/clip_image039-20250726215647-axawll8.jpg",
+        "audioFile": "Consonants_2a.mp3"
+      },
+      {
+        "symbol": "/d/",
+        "type": "浊辅音",
+        "description": "口型：微张。舌位：舌尖紧贴上齿龈形成阻碍，然后突然放开，声带振动。",
+        "examples": [
+          "do",
+          "bed",
+          "aid",
+          "down",
+          "dog",
+          "bad"
+        ],
+        "contrasts": [
+          "/d/ - /t/",
+          "do - to"
+        ],
+        "image": "/static/images/clip_image035-20250726215647-1yu3k8b.jpg",
+        "audioFile": "Consonants_4a.mp3"
+      },
+      {
+        "symbol": "/g/",
+        "type": "浊辅音",
+        "description": "口型：微张。舌位：舌后部隆起，紧贴软腭形成阻碍，然后突然放开，声带振动。",
+        "examples": [
+          "bag",
+          "game",
+          "glue",
+          "pig",
+          "go",
+          "big"
+        ],
+        "contrasts": [
+          "/g/ - /k/",
+          "game - came"
+        ],
+        "image": "/static/images/clip_image037-20250726215647-7akynvo.jpg",
+        "audioFile": "Consonants_8a.mp3"
+      },
+      {
+        "symbol": "/v/",
+        "type": "浊辅音",
+        "description": "口型：上牙贴下嘴唇让口腔内气流从唇齿间通过形成摩擦，声带振动。舌位：自然放置，用不到舌头。",
+        "examples": [
+          "leave",
+          "voice",
+          "love",
+          "very",
+          "have",
+          "give"
+        ],
+        "contrasts": [
+          "/v/ - /f/",
+          "voice - face"
+        ],
+        "image": "/static/images/clip_image041-20250726215647-msygaoe.jpg",
+        "audioFile": "Consonants_10a.mp3"
+      },
+      {
+        "symbol": "/ð/",
+        "type": "浊辅音",
+        "description": "口型：微微张开。舌位：舌尖轻触上齿，气流由舌齿间送出舌头与发生摩擦，声带振动。",
+        "examples": [
+          "this",
+          "that",
+          "they",
+          "mother",
+          "the",
+          "with"
+        ],
+        "contrasts": [
+          "/ð/ - /θ/",
+          "this - think"
+        ],
+        "image": "/static/images/clip_image041-20250726215647-msygaoe.jpg",
+        "audioFile": "Consonants_12a.mp3"
+      },
+      {
+        "symbol": "/z/",
+        "type": "浊辅音",
+        "description": "口型：稍微咧开一点。舌位：舌尖靠近上齿龈不要接触，气流由舌尖齿龈间送出，声带振动。",
+        "examples": [
+          "buzz",
+          "plays",
+          "rise",
+          "cause",
+          "zoo",
+          "his"
+        ],
+        "contrasts": [
+          "/z/ - /s/",
+          "buzz - bus"
+        ],
+        "image": "/static/images/clip_image040-20250726215647-2t6eth2.jpg",
+        "audioFile": "Consonants_14a.mp3"
+      },
+      {
+        "symbol": "/ʒ/",
+        "type": "浊辅音",
+        "description": "口型：微张，嘟起。舌位：舌前端靠近上齿龈后部，舌身抬起靠近上颚，气流从舌面与上颚缝隙中穿过，声带振动。",
+        "examples": [
+          "pleasure",
+          "leisure",
+          "vision",
+          "measure",
+          "garage",
+          "beige"
+        ],
+        "contrasts": [
+          "/ʒ/ - /ʃ/",
+          "measure - mesh"
+        ],
+        "image": "/static/images/clip_image048-20250726215647-l2vbrai.jpg",
+        "audioFile": "Consonants_16a.mp3"
+      },
+      {
+        "symbol": "/dʒ/",
+        "type": "浊辅音",
+        "description": "口型：微张，嘟起。舌位：舌尖贴住上齿龈后部形成阻碍，气流冲破阻碍发声舌身抬起，声带振动。",
+        "examples": [
+          "joke",
+          "large",
+          "edge",
+          "danger",
+          "jar",
+          "judge"
+        ],
+        "contrasts": [
+          "/dʒ/ - /tʃ/",
+          "jar - char"
+        ],
+        "image": "/static/images/clip_image050-20250726215647-qspbaba.jpg",
+        "audioFile": "Consonants_6a.mp3"
+      },
+      {
+        "symbol": "/m/",
+        "type": "鼻音",
+        "description": "口型：双唇闭拢。舌位：自然放置，让气流从鼻腔送出。",
+        "examples": [
+          "am",
+          "my",
+          "time",
+          "come",
+          "may",
+          "more"
+        ],
+        "contrasts": [
+          "/m/ - /n/",
+          "man - nan"
+        ],
+        "image": "/static/images/clip_image054-20250726215647-4f99hjh.jpg",
+        "audioFile": "Consonants_18a.mp3"
+      },
+      {
+        "symbol": "/n/",
+        "type": "鼻音",
+        "description": "口型：微微张开。舌位：舌尖抵上齿龈形成阻碍，气流从鼻腔送出。",
+        "examples": [
+          "nice",
+          "need",
+          "son",
+          "now",
+          "man",
+          "season"
+        ],
+        "contrasts": [
+          "/n/ - /ŋ/",
+          "sin - sing"
+        ],
+        "image": "/static/images/clip_image056-20250726215647-xuji6y7.jpg",
+        "audioFile": "Consonants_19a.mp3"
+      },
+      {
+        "symbol": "/ŋ/",
+        "type": "鼻音",
+        "description": "口型：微微张开。舌位：舌头中后部抵住上颚，气息从鼻子里出来。",
+        "examples": [
+          "ink",
+          "bank",
+          "long",
+          "song",
+          "thing",
+          "think"
+        ],
+        "contrasts": [
+          "/ŋ/ - /n/",
+          "sing - sin"
+        ],
+        "image": "/static/images/clip_image058-20250726215647-d1i0a4f.jpg",
+        "audioFile": "Consonants_20a.mp3"
+      },
+      {
+        "symbol": "/l/",
+        "type": "边音",
+        "description": "口型：微张。舌位：舌尖抵在上齿与上齿龈交界处，气流从舌边送出。",
+        "examples": [
+          "like",
+          "alive",
+          "lamb",
+          "live",
+          "love",
+          "tell"
+        ],
+        "contrasts": [
+          "/l/ - /r/",
+          "light - right"
+        ],
+        "image": "/static/images/clip_image045-20250726215647-rxaxcao.jpg",
+        "audioFile": "Consonants_21a.mp3"
+      },
+      {
+        "symbol": "/r/",
+        "type": "近音",
+        "description": "口型：撅起，轻吻的感觉。舌位：舌尖卷起来不要贴住上颚，舌身靠后。",
+        "examples": [
+          "road",
+          "rose",
+          "red",
+          "right",
+          "free",
+          "rain"
+        ],
+        "contrasts": [
+          "/r/ - /l/",
+          "right - light"
+        ],
+        "image": "/static/images/clip_image047-20250726215647-mz7snm0.jpg",
+        "audioFile": "Consonants_22a.mp3"
+      },
+      {
+        "symbol": "/j/",
+        "type": "近音",
+        "description": "口型：微张，扁平状。舌位：舌前部向上颚抬起。",
+        "examples": [
+          "yes",
+          "you",
+          "use",
+          "news",
+          "year",
+          "yellow"
+        ],
+        "contrasts": [
+          "/j/ - /dʒ/",
+          "yes - jest"
+        ],
+        "image": "/static/images/clip_image060-20250726215647-fyw1zag.jpg",
+        "audioFile": "Consonants_23a.mp3"
+      },
+      {
+        "symbol": "/w/",
+        "type": "近音",
+        "description": "口型：双唇收小并向前突出，发音时有一个滑动的过程发音短促。舌位：舌后部向软腭抬起，舌位高。",
+        "examples": [
+          "one",
+          "wait",
+          "week",
+          "want",
+          "we",
+          "war"
+        ],
+        "contrasts": [
+          "/w/ - /v/",
+          "we - vee"
+        ],
+        "image": "/static/images/clip_image062-20250726215647-fy7itfi.jpg",
+        "audioFile": "Consonants_24a.mp3"
+      }
+    ]
+  }
+}

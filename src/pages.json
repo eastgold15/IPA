@@ -78,15 +78,6 @@
       }
     },
     {
-      "path": "pages/conversation/conversation",
-      "type": "page",
-      "layout": "tabbar",
-      "style": {
-        "navigationStyle": "custom",
-        "navigationBarTitleText": "对话"
-      }
-    },
-    {
       "path": "pages/phonetics/alphabet",
       "type": "page",
       "style": {
@@ -141,14 +132,6 @@
     {
       "path": "pages/phonetics/phonetic-chart",
       "type": "page"
-    },
-    {
-      "path": "pages/resume/resume",
-      "type": "page",
-      "layout": "default",
-      "style": {
-        "navigationBarTitleText": "简历信息收集"
-      }
     },
     {
       "path": "pages/video/video-player",
